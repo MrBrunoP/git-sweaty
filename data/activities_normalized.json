@@ -12555,5 +12555,31 @@
     "start_date_local": "2026-11-25T18:31:51Z",
     "type": "Soccer",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 4585.0,
+    "elevation_gain": 150.0,
+    "id": "21155672613",
+    "moving_time": 1948.0,
+    "name": "Nossa Senhora dos Rem\u00e9dios \ud83d\udd4d",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T15:14:02Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 5172.2,
+    "elevation_gain": 34.0,
+    "id": "21156311357",
+    "moving_time": 1728.0,
+    "name": "Afternoon Run \ud83c\udf8f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T16:12:27Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
