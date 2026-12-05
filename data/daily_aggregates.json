@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:17:25.556707+00:00",
+  "generated_at": "2026-12-05T22:07:11.712390+00:00",
   "years": {
     "2011": {
       "Hike": {
@@ -6555,6 +6555,25 @@
           "distance": 15065.6,
           "elevation_gain": 235.0,
           "moving_time": 5450.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21230665156"
+          ],
+          "count": 1,
+          "distance": 4548.0,
+          "elevation_gain": 33.0,
+          "moving_time": 1414.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21241783056",
+            "21242046309"
+          ],
+          "count": 2,
+          "distance": 5318.1,
+          "elevation_gain": 66.0,
+          "moving_time": 1519.0
         }
       },
       "Soccer": {
@@ -7229,6 +7248,15 @@
           "distance": 162.5,
           "elevation_gain": 20.0,
           "moving_time": 143.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21241227752"
+          ],
+          "count": 1,
+          "distance": 1586.0,
+          "elevation_gain": 28.0,
+          "moving_time": 1075.0
         }
       },
       "WeightTraining": {
