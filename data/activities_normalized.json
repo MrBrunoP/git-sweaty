@@ -12672,5 +12672,18 @@
     "start_date_local": "2026-12-06T13:59:48Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 14374.0,
+    "elevation_gain": 164.0,
+    "id": "21271909234",
+    "moving_time": 5164.0,
+    "name": "Ver a Geada \u2744\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-08T10:06:34Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
