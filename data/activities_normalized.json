@@ -12685,5 +12685,18 @@
     "start_date_local": "2026-12-08T10:06:34Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 3973.1,
+    "elevation_gain": 37.8,
+    "id": "21289816748",
+    "moving_time": 3474.0,
+    "name": "Evening Football \ud83e\udd76",
+    "raw_activity_type": "Soccer",
+    "raw_type": "Soccer",
+    "start_date_local": "2026-12-09T18:59:52Z",
+    "type": "Soccer",
+    "year": 2026
   }
 ]
