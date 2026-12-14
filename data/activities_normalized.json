@@ -12724,5 +12724,18 @@
     "start_date_local": "2026-12-12T17:46:38Z",
     "type": "IceSkate",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 10716.2,
+    "elevation_gain": 153.0,
+    "id": "21330251547",
+    "moving_time": 3651.0,
+    "name": "Calminho de Domingo \u2744\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T10:31:42Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
