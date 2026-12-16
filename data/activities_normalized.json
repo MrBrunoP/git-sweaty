@@ -12737,5 +12737,18 @@
     "start_date_local": "2026-12-13T10:31:42Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 6808.0,
+    "elevation_gain": 74.0,
+    "id": "21355810709",
+    "moving_time": 2169.0,
+    "name": "Afternoon Run \ud83e\udde3",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T15:51:41Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
