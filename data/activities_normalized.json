@@ -12750,5 +12750,18 @@
     "start_date_local": "2026-12-15T15:51:41Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 5742.0,
+    "elevation_gain": 147.0,
+    "id": "21376116878",
+    "moving_time": 2104.0,
+    "name": "12x Hills \ud83d\udc36",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-17T10:34:38Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
