@@ -12763,5 +12763,31 @@
     "start_date_local": "2026-12-17T10:34:38Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 11436.0,
+    "elevation_gain": 205.0,
+    "id": "21408404299",
+    "moving_time": 4075.0,
+    "name": "Morning Run \ud83e\udde4",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-20T10:11:56Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 432.6,
+    "elevation_gain": 2.0,
+    "id": "21408574394",
+    "moving_time": 271.0,
+    "name": "Cool Down",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-20T11:29:40Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
