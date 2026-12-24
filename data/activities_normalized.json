@@ -12802,5 +12802,18 @@
     "start_date_local": "2026-12-22T16:40:09Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 5809.9,
+    "elevation_gain": 75.0,
+    "id": "21457692551",
+    "moving_time": 1845.0,
+    "name": "Consoada Run \ud83c\udf85\ud83c\udf81",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-24T17:42:25Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
