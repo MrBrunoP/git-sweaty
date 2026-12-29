@@ -6922,6 +6922,20 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 16,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 15,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13592,6 +13606,15 @@
           "distance": 11473.0,
           "elevation_gain": 114.0,
           "moving_time": 3505.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21499256999"
+          ],
+          "count": 1,
+          "distance": 8688.5,
+          "elevation_gain": 112.0,
+          "moving_time": 4209.0
         }
       },
       "Soccer": {
@@ -14302,6 +14325,15 @@
           "distance": 432.6,
           "elevation_gain": 2.0,
           "moving_time": 271.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21499256912"
+          ],
+          "count": 1,
+          "distance": 256.0,
+          "elevation_gain": 22.0,
+          "moving_time": 230.0
         }
       },
       "WeightTraining": {
@@ -14483,7 +14515,7 @@
       }
     }
   },
-  "generated_at": "2026-12-27T19:23:00.321525+00:00",
+  "generated_at": "2026-12-29T00:02:01.788709+00:00",
   "other_bucket": "OtherSports",
   "repo": "MrBrunoP/git-sweaty",
   "source": "strava",
