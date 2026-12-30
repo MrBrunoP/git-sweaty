@@ -12880,5 +12880,44 @@
     "start_date_local": "2026-12-28T15:29:45Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 5009.3,
+    "elevation_gain": 68.6,
+    "id": "21515852175",
+    "moving_time": 4265.0,
+    "name": "Passeio Matinal \ud83d\udd4d",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-29T10:40:20Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 154.0,
+    "elevation_gain": 13.0,
+    "id": "21526359265",
+    "moving_time": 93.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T20:03:33Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 10338.0,
+    "elevation_gain": 134.0,
+    "id": "21526359425",
+    "moving_time": 3870.0,
+    "name": "\u00daltima do ano \u2728",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T18:54:56Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
