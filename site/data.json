@@ -6957,6 +6957,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 9,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -14553,9 +14560,22 @@
           "moving_time": 1448.0
         }
       }
+    },
+    "2027": {
+      "Run": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21543126679"
+          ],
+          "count": 1,
+          "distance": 11002.5,
+          "elevation_gain": 120.0,
+          "moving_time": 3625.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:09:54.476411+00:00",
+  "generated_at": "2027-01-01T21:32:56.798019+00:00",
   "other_bucket": "OtherSports",
   "repo": "MrBrunoP/git-sweaty",
   "source": "strava",
@@ -14674,6 +14694,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
